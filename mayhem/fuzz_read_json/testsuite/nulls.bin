@@ -1,0 +1,3 @@
+{"columns":[{"name":"i","type":"BIGINT"},{"name":"d","type":"DOUBLE"},{"name":"s","type":"STRING"}]}\
+{"i":null,"d":2.5}
+{}
